@@ -1,0 +1,7 @@
+{
+  "name": "Snowfall",
+  "description": "Hiệu ứng tuyết rơi phủ lên khung chat.",
+  "authors": [{ "name": "ban-dien-ten-vao-day" }],
+  "main": "index.js",
+  "vendetta": { "icon": "ic_sparkle" }
+}
